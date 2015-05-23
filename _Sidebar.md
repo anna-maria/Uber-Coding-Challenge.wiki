@@ -1,1 +1,1 @@
-* [/movies](Movies#movies)
+* [/movies](Movies#get-movies)
