@@ -55,7 +55,9 @@ Sample Request:
 > POST /movies
 
 Sample POST body(JSON):
-```{"name": "Hello"}```
+```
+{"name": "Hello"}
+```
 
 Sample Response:
  ```
