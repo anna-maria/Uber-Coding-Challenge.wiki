@@ -54,7 +54,7 @@ This endpoint handles creating a movie resource.
 Sample Request:
 > POST /movies
 
-Sample POST body(JSON):
+Sample POST body (JSON):
 ```
 {"name": "Hello"}
 ```
