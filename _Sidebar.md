@@ -1,3 +1,5 @@
 * [GET /movies](Movies#get-movies)
 * [GET /movies/:id](Movies#get-moviesid)
 * [POST /movies](Movies#post-movies)
+* [PUT /movies/:id](Movies#put-moviesid)
+* [DELETE /movies/:id](Movies#delete-moviesid)
