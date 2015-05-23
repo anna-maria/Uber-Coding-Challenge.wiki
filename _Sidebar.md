@@ -1,2 +1,3 @@
-* [/movies](Movies#get-movies)
-* [/movies/:id](Movies#get-moviesid)
+* [GET /movies](Movies#get-movies)
+* [GET /movies/:id](Movies#get-moviesid)
+* [POST /movies](Movies#get-postmovies)
