@@ -66,3 +66,21 @@ Sample Response:
     "id": "2"
 }
 ```
+
+## PUT /movies/:id
+This endpoint handles updating a movie resource by id.
+
+Sample Request:
+> PUT /movies/:id
+
+Sample PUT body (JSON):
+
+Sample Response:
+
+## DELETE /movies/:id
+This endpoint handles deleting a movie resource by id.
+
+Sample Request:
+> DELETE /movies/2
+
+Sample Response:
