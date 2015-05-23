@@ -1,4 +1,5 @@
-#Get /movies
+#Movies
+
 
 This endpoint handles retrieving a list of all movies. 
 
