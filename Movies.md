@@ -31,3 +31,19 @@ Sample  Request:
 This query parameter is used primarily for autocomplete. A term ("18" in the sample) is set as the value of the name parameter key. The name query parameter is used mainly with the fields=name for returning a proper movie name list. 
 Sample  Request:
 > GET /movies?name=18
+
+## GET /movies/:id
+This endpoint handles retrieving a specific movie based on id.
+
+ Sample Request:
+> GET /movies/1
+
+Sample Response:
+ ```
+{
+    "id":"1",
+    "name":"180",
+    "lat":"37.8195",
+    "lng":"-122.4785"
+}
+```
