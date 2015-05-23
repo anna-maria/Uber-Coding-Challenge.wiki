@@ -1,2 +1,2 @@
 * [/movies](Movies#get-movies)
-* [/movies/:id](Movies#get-movies/id)
+* [/movies/:id](Movies#get-moviesid)
