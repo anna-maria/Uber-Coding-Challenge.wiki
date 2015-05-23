@@ -47,3 +47,20 @@ Sample Response:
     "lng":"-122.4785"
 }
 ```
+
+## POST /movies
+This endpoint handles creating a movie resource.
+
+Sample Request:
+> POST /movies
+
+Sample POST body(JSON):
+> {"name": "Hello"}
+
+Sample Response:
+ ```
+{
+    "name": "Hello",
+    "id": "2"
+}
+```
