@@ -4,7 +4,7 @@ This RESTful API was built for listing movie filming locations in SF. It is writ
 
 ##API Endpoints:
 
-* GET / (Used to display very minimal map interface)
+* [GET / (Used to display very minimal map interface)](GET /movies)
 * GET /movies
 * GET /movies/:id
 * POST /movies
