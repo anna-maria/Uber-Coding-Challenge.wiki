@@ -31,8 +31,7 @@ Sample Response:
             "lat":"37.8455",
             "lng":"-122.4593"
         }]
-    }
-]
+}]
 ```
 
 ###Query Parameters
@@ -61,19 +60,19 @@ This endpoint handles retrieving a specific movie based on id.
 
 Sample Response:
  ```
-{
+[{
     "id":"1",
     "name":"180",
     "locations" : 
-        {
+        [{
             "lat":"37.8195",
             "lng":"-122.4785"
         },
         {
             "lat":"37.8495",
             "lng":"-122.458"
-        }
-}
+        }]
+}]
 ```
 
 ## POST /movies
