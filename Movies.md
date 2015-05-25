@@ -106,7 +106,9 @@ Sample PUT body (JSON):
 ```
 
 Sample Response:
-> There is no response body - a 200 HTTP status code should be returned.
+```
+There is no response body - a 200 HTTP status code should be returned.
+```
 
 ## DELETE /movies/:id
 This endpoint handles deleting a movie resource by id.
@@ -115,4 +117,6 @@ Sample Request:
 > DELETE /movies/2
 
 Sample Response:
-> There is no response body - a 204 HTTP status code should be returned.
+```
+There is no response body - a 204 HTTP status code should be returned.
+```
